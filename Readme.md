@@ -26,6 +26,4 @@ task3shared
 
 tests
 
-<img width="540" height="95" alt="image" src="https://github.com/user-attachments/assets/09f2b467-e05c-4897-89f8-bb6bf3310c23" />
-
-
+<img width="416" height="57" alt="image" src="https://github.com/user-attachments/assets/a42ee4da-4e06-4e97-80d5-7d60eb60e944" />
